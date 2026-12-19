@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<!DOCTYPE svg [<!ENTITY xxe SYSTEM "file:///usr/share/pixmaps/python2.7.xpm">]>
+<svg xmlns="http://www.w3.org/2000/svg" width="8000" height="180">
+<rect width="8000" height="180" fill="white"/>
+<text x="4" y="60" font-size="18" font-family="monospace" fill="black">&xxe;</text>
+</svg>
